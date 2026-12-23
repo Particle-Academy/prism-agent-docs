@@ -288,7 +288,7 @@
                     "package": "particle-academy/last-word",
                     "file": "src/Schema/Schema.php",
                     "section": "BAND_REFUSED_TYPES",
-                    "quote": "public const BAND_REFUSED_TYPES = ['chart', 'pageBreak', 'portable'];"
+                    "quote": "public const BAND_REFUSED_TYPES = ['chart', 'pageBreak', 'portable'"
                 }
             ]
         },
@@ -337,7 +337,7 @@
                     "package": "particle-academy/last-word",
                     "file": "src/Schema/Schema.php",
                     "section": "pageBreak.page",
-                    "quote": "'properties' => array_diff_key($pageProps, ['background' => true]),"
+                    "quote": "array_diff_key($pageProps, ['background' => true])"
                 }
             ],
             "council": "Fancy gap order item 11 (watermarks and per-section backgrounds, built on CC-fancy-0055). One page colour per document is the format's (w:background); a different background on some pages is a full-page shape behind the text, which Word can save and last-word does not write yet."
