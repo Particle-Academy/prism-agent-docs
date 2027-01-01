@@ -10,7 +10,7 @@ composer require particle-academy/prism-agent-docs
 ```
 
 Requires PHP 8.4 or later (last-word's floor), `particle-academy/prism-harness` 0.26.3 or later
-and `particle-academy/last-word` 0.21. Run prism-harness's migrations first: the agent is a
+and `particle-academy/last-word` 0.26 or later. Run prism-harness's migrations first: the agent is a
 named harness agent.
 
 ## Usage

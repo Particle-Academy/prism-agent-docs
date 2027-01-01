@@ -8,6 +8,10 @@ No breaking changes.
 
 Nothing in the public API is removed or renamed. `Workspace::limits()` and `DocsResult::$limits` may now hold `null` for `alternative`, when no alternative is left to offer.
 
+### Changed
+
+- `particle-academy/last-word` 0.26 or later is required. It contains the fix for [GHSA-4fjv-pm8q-g2j3](https://github.com/Particle-Academy/last-word/security/advisories/GHSA-4fjv-pm8q-g2j3).
+
 ### Fixed
 
 - **Never offer what the document already is.** The model chose "keep the header art inside the page margins, as it is now" on a letterhead whose art already was, and the person was offered their own layout. The offered alternative is now decided in code: the model's choice unless the working copy already holds every value it would set, else the closest alternative that would change something, else none, and then the message is the limit alone. On S4 and R2 the offer is now "set the side margins to zero for the whole page".
